@@ -1,4 +1,4 @@
-# reactive_pricing_engine/benchmark.py
+# Benchmark the performance of our DAG-engine against Naive for-loop engine
 
 import time
 import random

@@ -1,4 +1,4 @@
-# reactive_pricing_engine/test_integration.py
+# CLI-based testing script for a portfolio of 2 options
 
 import pricing_engine
 from dag_engine.node import MarketDataNode

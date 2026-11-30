@@ -1,4 +1,4 @@
-# reactive_pricing_engine/simulation/market_sim.py
+# A simple market simulator using GBM for benchmarking
 
 import math
 import random

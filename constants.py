@@ -1,4 +1,4 @@
-# reactive_pricing_engine/constants.py
+# Store ticker names and other constants to maintain clean variables
 
 RISK_FREE_RATE = 0.045
 DEFAULT_TICK_INTERVAL = 1.0

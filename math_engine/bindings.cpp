@@ -1,3 +1,5 @@
+// This file binds the C++ engine with Python for low-latency price calculation without copying the whole content from C++ -> Python.
+
 #include <pybind11/pybind11.h>
 #include "black_scholes.h"
 

@@ -1,4 +1,4 @@
-# reactive_pricing_engine/app.py
+# Streamlit UI Dashboard
 
 import math
 import random

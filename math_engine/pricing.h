@@ -1,3 +1,6 @@
+// This file builds the backbone of the pricing functions with arguments
+// OptionMetrics can be used further to layout other formulas as well such as Binomial tree, Monte carlo, etc.
+
 #pragma once
 
 namespace pricing {
@@ -16,7 +19,7 @@ struct OptionMetrics {
     double rho;
 };
 
-OptionMetrics calculate_black_scholes(
+OptionMetrics BlackScholesPricer(
     double S,
     double K,
     double T,

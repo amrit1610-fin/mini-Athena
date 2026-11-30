@@ -1,4 +1,7 @@
-#include "black_scholes.h"
+// This file builds the body of the original Option Pricer
+// Similar files can be made for other formulas (Binomial, Monte carlo, etc.)
+
+#include "pricing.h"
 #include <cmath>
 #include <algorithm>
 
@@ -17,7 +20,7 @@ namespace {
     }
 }
 
-OptionMetrics calculate_black_scholes(
+OptionMetrics BlackScholesPricer(
     double S,
     double K,
     double T,

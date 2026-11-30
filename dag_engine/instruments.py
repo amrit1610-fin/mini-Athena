@@ -1,3 +1,5 @@
+# Here we build classes of various Option types (built in C++) so that they can be directly imported later without write-overhead
+
 import pricing_engine
 from .node import MarketDataNode, CalculationNode
 

@@ -1,4 +1,4 @@
-# reactive_pricing_engine/dag_engine/portfolio.py
+# Here we design the Portfolio structure that will take tickers and calculate it's price and risks per tick
 
 from typing import List, Dict, Optional, Set
 from .node import CalculationNode, Node
