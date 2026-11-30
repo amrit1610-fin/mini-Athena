@@ -63,7 +63,7 @@ Evaluated on a **500-option portfolio** (50 underlyings $\times$ 10 options) acr
 ```text
 reactive_pricing_engine/
 ├── cpp_math/
-│   ├── black_scholes.hpp     # OptionType, OptionMetrics, and kernel declarations
+│   ├── pricing.h     # OptionType, OptionMetrics, and kernel declarations
 │   ├── black_scholes.cpp     # C++17 single-pass Black-Scholes & Greeks
 │   └── bindings.cpp          # Pybind11 bindings with GIL release
 ├── dag_engine/
