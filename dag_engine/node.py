@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from typing import List, Any, Callable
+from typing import List, Any, Callable, Optional
 
 class Node(ABC):
     "Abstract base class for node of a DAG"
@@ -20,10 +20,12 @@ class Node(ABC):
             if not obs.is_dirty:
                 obs.mark_dirty()
 
-    def mark_dirty(self) -> None:
-        "Marks node for recalculation"
-        self.is_dirty = True
-        self.notify_observers()
+    def mark_dirty(self, source: Optional['Node'] = None) -> None:
+        """Marks this node dirty and notifies observers which node triggered it."""
+        if not self.is_dirty:
+            self.is_dirty = True
+            for obs in self.observers:
+                obs.mark_dirty(self)
 
     @abstractmethod
     def get_value(self) -> Any:
